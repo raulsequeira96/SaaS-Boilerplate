@@ -16,3 +16,7 @@ desktop.ini
 *.env
 !**/.env.example
 !**/.env.local.example
+
+CLAUDE.md
+frontend/package-lock.json
+frontend/yarn.lock
