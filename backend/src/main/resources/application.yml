@@ -38,6 +38,10 @@ application:
     public-key: ${MP_PUBLIC_KEY:TEST-reemplazar-con-clave-real}
     webhook-secret: ${MP_WEBHOOK_SECRET:reemplazar-con-secreto-real}
     notification-url: ${MP_NOTIFICATION_URL:http://localhost:8080/api/v1/payments/webhook}
+    sandbox: ${MP_SANDBOX:true}
+    success-url: ${MP_SUCCESS_URL:http://localhost:3000/dashboard?payment=success}
+    failure-url: ${MP_FAILURE_URL:http://localhost:3000/dashboard?payment=failure}
+    pending-url: ${MP_PENDING_URL:http://localhost:3000/dashboard?payment=pending}
 
   cors:
     allowed-origins: ${CORS_ORIGINS:http://localhost:3000}
